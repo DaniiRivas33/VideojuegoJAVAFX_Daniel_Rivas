@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="480" prefWidth="640" spacing="25" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxvideojuego.MenuController">
+
+    <Label style="-fx-font-size: 32px; -fx-font-weight: bold;" text="Juego Prueba Reflejos">
+      <font>
+         <Font size="11.0" />
+      </font></Label>
+
+    <Button onAction="#onJugar" prefHeight="45" prefWidth="220" text="Jugar" />
+
+    <Button onAction="#onSalir" prefHeight="45" prefWidth="220" text="Salir" />
+
+    <Label style="-fx-font-size: 14px; -fx-text-fill: #555555;" text="Presiona el color que se le indica en el tiempo indicado" wrapText="true" />
+
+</VBox>
